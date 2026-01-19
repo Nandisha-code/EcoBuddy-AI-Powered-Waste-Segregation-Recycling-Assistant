@@ -1,0 +1,18 @@
+Hello everyone, this is my project EcoBuddy – an AI Waste Segregation Assistant.
+
+The problem is that many people do not know how to segregate waste properly.
+Items like batteries, plastic bottles, food waste, and medicines are often mixed together.
+This reduces recycling efficiency and increases pollution and landfill waste.
+
+EcoBuddy solves this using AI.
+The user enters a waste item name, for example “battery”.
+EcoBuddy instantly predicts the category like E-waste or hazardous waste
+and provides correct disposal steps.
+
+It also uses RAG-style retrieval from a knowledge base to provide verified information
+like composting tips and recycling guidance.
+
+This project supports SDG 11 Sustainable Cities and Communities
+and SDG 12 Responsible Consumption and Production.
+
+Thank you.
